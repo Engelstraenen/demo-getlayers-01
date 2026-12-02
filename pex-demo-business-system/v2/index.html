@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Business-System Demo · V2 Belegfluss · PROJEKT EX</title>
+<link rel="icon" href="../shared/img/ex-zeichen.svg">
+<link rel="stylesheet" href="../shared/fonts.css">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="v2.css">
+</head>
+<body>
+<header class="hd">
+  <img class="hd__logo" src="../shared/img/wortmarke-dunkel.png" alt="PROJEKT EX" width="140" height="19">
+  <span class="hd__demo">Demo von PROJEKT EX, Beispieldaten</span>
+  <div class="hd__right">
+    <div class="seg" role="tablist" aria-label="Ansicht">
+      <button type="button" role="tab" data-mode="excel" id="mode-excel">Vorher: Excel</button>
+      <button type="button" role="tab" data-mode="system" id="mode-system">Mit System</button>
+    </div>
+    <button type="button" class="btn btn--ghost btn--sm hd__reset" data-act="reset" aria-label="Demo zurücksetzen"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><span class="hide-s">Zurücksetzen</span></button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>Ein Beleg, eine Kette.</h1>
+    <p>Lindtal Technik-Großhandel GmbH, eine fiktive Beispielfirma. Jede Karte ist ein echter Datensatz. Tippen Sie eine Karte an und verfolgen Sie, wie Angebot, Lager, Rechnung und Personal aufeinander reagieren.</p>
+  </section>
+  <div id="kpis" class="kpis"></div>
+  <div id="board"></div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Module"></nav>
+  <section id="module" class="module"></section>
+</main>
+<div id="scrim" class="scrim"></div>
+<aside id="drawer" class="drawer" aria-hidden="true" aria-label="Details"></aside>
+<script>window.PEX_KEY='pex-demo-business-v2-fluss';</script>
+<script src="../shared/core.js"></script>
+<script src="../shared/views.js"></script>
+<script src="v2.js"></script>
+</body>
+</html>
