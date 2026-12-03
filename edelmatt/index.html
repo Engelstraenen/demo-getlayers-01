@@ -7,7 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Edelmatt Wohnkonzepte · Räume mit Charakter</title>
 <meta name="description" content="Edelmatt Wohnkonzepte, Slava Oborovski: Designspachtel und fugenlose Oberflächen in NRW.">
-<link rel="preload" href="img/intro.jpg" as="image">
+<link rel="preload" href="img/intro-mobil.webp" as="image" type="image/webp" media="(max-width:760px)">
+<link rel="preload" href="img/intro.webp" as="image" type="image/webp" media="(min-width:761px)">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="home.css">
 </head>
@@ -26,7 +27,12 @@
 <!-- 1 HERO -->
 <section class="sec intro" id="start" data-theme="dark" aria-label="Edelmatt Wohnkonzepte">
   <div class="intro-beton" aria-hidden="true"></div>
-  <div class="intro-wall" data-wall><img data-hero src="img/intro.jpg" alt="Spachtelzug: helle Putzwand neben rohem Beton" width="1280" height="720"></div>
+  <div class="intro-wall" data-wall><picture>
+    <source media="(max-width:760px)" type="image/webp" srcset="img/intro-mobil.webp">
+    <source media="(max-width:760px)" type="image/jpeg" srcset="img/intro-mobil.jpg">
+    <source type="image/webp" srcset="img/intro.webp">
+    <img data-hero src="img/intro.jpg" alt="Spachtelzug im Streiflicht auf einer warmen Putzfläche" width="1280" height="720">
+  </picture></div>
   <div class="intro-edge" data-edge aria-hidden="true"></div>
   <div class="intro-type">
     <h1 class="intro-title" data-title aria-label="Edelmatt">EDELMATT</h1>

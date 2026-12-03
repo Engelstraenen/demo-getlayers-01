@@ -42,6 +42,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .intro{background:#2b2a27}
 .intro-beton{position:absolute;inset:0;background:url(img/beton.jpg) center/cover;filter:brightness(.62) saturate(.6)}
 .intro-wall{position:absolute;inset:0;will-change:clip-path}
+.intro-wall picture{display:block;width:100%;height:100%}
 .intro-wall img,.room-img img,.tech-img img,.k-img img,.farben-raum img{width:100%;height:100%;object-fit:cover}
 .intro-edge{position:absolute;left:0;top:0;width:3px;height:140%;transform-origin:0 0;background:linear-gradient(90deg,rgba(255,250,240,0),rgba(255,248,236,.95) 45%,rgba(120,105,85,.55) 60%,rgba(0,0,0,0));filter:blur(.6px);box-shadow:0 0 18px 6px rgba(255,244,225,.35);opacity:0;pointer-events:none}
 .intro-type{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:4vh;text-align:center}
@@ -113,7 +114,7 @@ body.home .intro-sub{margin-top:clamp(14px,2.6vh,26px);color:#f1e9dc;font-size:c
 @media (max-width:760px){
   .links{display:none}.burger{display:flex;width:40px;height:40px}
   .nav.at-intro{justify-content:flex-start}
-  .intro-wall img{object-position:58% 50%}
+  .intro-wall img{object-position:50% 50%}
   .intro-beton{background-position:30% 50%}
   body.home .intro-title{font-size:9.4vw;letter-spacing:.24em}
   body.home .intro-type{padding-left:24px}
