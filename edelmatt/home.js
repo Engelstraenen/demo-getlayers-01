@@ -54,9 +54,8 @@
   gsap.set('[data-sub]', { opacity: 0, y: 10 });
   gsap.set('.scroll-cue', { opacity: 0 });
   const tl = gsap.timeline({ delay: 0.35, onComplete: () => document.body.classList.remove('is-loading') });
-  tl.to(edge, { opacity: 1, duration: 0.2 })
-    .to(st, { p: -62, duration: 2.1, ease: 'power2.inOut', onUpdate: draw }, '<')
-    .to(edge, { opacity: 0, duration: 0.35 }, '-=0.35')
+  // Kein leuchtender Kanten-Overlay: der Spachtelzug sitzt im Bild, der Übergang bleibt der dunkle Beton.
+  tl.to(st, { p: -62, duration: 2.1, ease: 'power2.inOut', onUpdate: draw })
     .to('.intro-title .ch', { opacity: 1, y: 0, filter: 'blur(0px)', duration: 1.1, ease: 'expo.out', stagger: 0.06 }, '-=0.9')
     .to('[data-sub]', { opacity: 1, y: 0, duration: 0.9, ease: 'expo.out' }, '-=0.7')
     .to('.scroll-cue', { opacity: 1, duration: 0.6 }, '-=0.4');

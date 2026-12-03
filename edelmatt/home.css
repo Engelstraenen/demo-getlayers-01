@@ -14,22 +14,21 @@
 .koll-raum{position:relative;overflow:hidden;box-shadow:0 0 0 1px rgba(60,50,40,.12)}
 .koll-raum img{width:100%;height:100%;object-fit:cover}
 .koll-copy{align-self:center}
-.swatches{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.2vw,18px);margin-top:20px;max-width:380px}
-.swatches li{position:relative;aspect-ratio:1;background:var(--c);overflow:hidden}
-.swatches li:before{content:'';position:absolute;inset:0;background:url(img/makro-putz.jpg) center/cover;mix-blend-mode:soft-light;opacity:.9}
-.swatches span{position:absolute;left:10px;bottom:8px;font-size:11px;letter-spacing:.14em;color:#fff;opacity:0;transition:opacity .3s var(--ease);text-shadow:0 1px 8px rgba(0,0,0,.4);z-index:2}
-@media (hover:hover){.swatches li:hover span{opacity:1}}
+.koll-list{list-style:none;display:flex;flex-direction:column;gap:clamp(22px,4vh,40px);margin-top:clamp(22px,4vh,40px);max-width:420px}
+.koll-name{font-family:'Jost';font-weight:400;font-size:clamp(16px,1.35vw,24px);letter-spacing:.22em;text-transform:uppercase;color:#2b2925}
+.koll-claim{margin-top:8px;font-size:clamp(14px,1.15vw,20px);letter-spacing:.06em;color:#5a5148}
 /* 4 Technik */
 .technik2{background:#f7f3ec}
 .tech2-copy{position:absolute;left:6%;top:15%;width:40%}
 .tech2-title{font-family:'Cormorant';font-weight:400;color:#2b2925;font-size:clamp(46px,6.2vw,130px);line-height:1.04}
+.tech2-tone{margin-top:clamp(14px,2.2vh,22px);font-size:clamp(13px,1.05vw,18px);letter-spacing:.2em;text-transform:uppercase;color:#5a5148}
 .tech2-list{margin-top:clamp(22px,4vh,40px);max-width:420px}
 .tex-tile{position:absolute;left:6%;bottom:9%;width:38%;height:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(60,50,40,.12)}
 .tex-tile img{width:100%;height:100%;object-fit:cover}
 .layers{position:absolute;right:7%;top:50%;width:min(40vw,640px);aspect-ratio:1.4;transform:translateY(-52%);perspective:1400px}
-.layers i{position:absolute;left:0;right:0;top:0;height:62%;background:url(img/makro-putz.jpg) center/cover;border:1px solid rgba(60,50,40,.25);box-shadow:0 18px 30px -18px rgba(0,0,0,.45);transform:translateY(calc(var(--k)*var(--gap,22%))) rotateX(58deg) rotateZ(-28deg) scale(.7);transform-origin:50% 50%;will-change:transform;filter:brightness(calc(1 - var(--k)*.05))}
+.layers i{position:absolute;left:0;right:0;top:0;height:62%;background:url(img/makro-volcanic-onyx.jpg) center/cover;border:1px solid rgba(60,50,40,.25);box-shadow:0 18px 30px -18px rgba(0,0,0,.45);transform:translateY(calc(var(--k)*var(--gap,22%))) rotateX(58deg) rotateZ(-28deg) scale(.7);transform-origin:50% 50%;will-change:transform;filter:brightness(calc(1 - var(--k)*.05))}
 .layers i:nth-child(1){background-blend-mode:normal}
-.layers i:nth-child(2){filter:sepia(.25) brightness(.97)}.layers i:nth-child(3){filter:sepia(.35) brightness(.94)}.layers i:nth-child(4){filter:sepia(.45) brightness(.9)}
+.layers i:nth-child(2){filter:brightness(.94)}.layers i:nth-child(3){filter:brightness(.88)}.layers i:nth-child(4){filter:brightness(.82)}
 /* 5 Projekt */
 .projekt{background:#f4efe7}
 .proj-copy{position:absolute;left:6%;top:30%;width:28%}
@@ -66,7 +65,7 @@
   .textur:after{background:linear-gradient(0deg,rgba(231,221,205,.95) 0,rgba(231,221,205,.7) 45%,rgba(231,221,205,0) 80%)}
   .kollektion{grid-template-columns:1fr;grid-template-rows:38% 1fr;padding:84px 24px 28px;gap:18px}
   .koll-raum img{object-position:50% 70%}
-  .swatches{grid-template-columns:repeat(3,1fr);margin-top:12px}
+  .koll-list{margin-top:16px;gap:18px}
   .tech2-copy{left:24px;right:24px;top:15%;width:auto}
   .tech2-title{font-size:13vw}
   .tex-tile{left:24px;bottom:5%;width:36%}
@@ -84,10 +83,10 @@
 
 .oberfl{background:#f7f3ec;display:flex;flex-direction:column;justify-content:center;padding:0 8%}
 .ob-title{font-family:'Cormorant';font-weight:400;color:#2b2925;font-size:clamp(44px,6vw,120px);margin-bottom:clamp(24px,5vh,50px)}
-.ob-grid{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,1.2vw,18px)}
+.ob-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1.2vw,18px)}
 .ob-grid li{position:relative;aspect-ratio:3/4;background:var(--t);overflow:hidden;box-shadow:0 0 0 1px rgba(60,50,40,.12)}
 .ob-grid li:before{content:'';position:absolute;inset:0;background:var(--i) center/cover;mix-blend-mode:multiply;opacity:.85}
 .ob-grid span{position:absolute;left:12px;bottom:12px;color:#fff;font-size:clamp(11px,.9vw,14px);letter-spacing:.2em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.45);z-index:2}
-@media (max-width:760px){.ob-grid{grid-template-columns:repeat(2,1fr)}.ob-grid li:nth-child(5){grid-column:span 2;aspect-ratio:2/1}}
+@media (max-width:760px){.ob-grid{grid-template-columns:repeat(2,1fr)}}
 .k2-card .k-rule{background:#e6d9c0}.k2-card .k-rule-wide{background:#e6d9c0}.k2-card svg{stroke:currentColor}
 .kontakt2 .foot,.kontakt2 .foot a,.kontakt2 .foot span{color:#e6d9c0;opacity:1}
