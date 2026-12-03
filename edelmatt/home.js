@@ -23,9 +23,7 @@
     const sec = $$('.sec').find(s => { const r = s.getBoundingClientRect(); return r.top <= y && r.bottom > y; });
     if (!sec) return;
     nav.classList.toggle('is-light', sec.dataset.theme === 'light');
-    nav.classList.toggle('at-intro', sec.id === 'start' && scrollY < innerHeight * 0.35);
   };
-  if ($('#start')) nav.classList.add('at-intro');
   addEventListener('scroll', navTheme, { passive: true });
 
   if (reduce || !window.gsap) { document.body.classList.remove('is-loading'); navTheme(); return; }

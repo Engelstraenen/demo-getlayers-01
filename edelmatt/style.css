@@ -16,6 +16,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* NAV */
 .nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:clamp(16px,2.6vw,36px) clamp(18px,3vw,44px);color:#f3ede3;transition:color .4s var(--ease)}
+.links,.burger{margin-left:auto}
 .nav.is-light{color:var(--ink2)}
 .logo{display:flex;align-items:center;gap:clamp(10px,1.1vw,16px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
 .logo-mark{width:clamp(26px,2.4vw,34px);aspect-ratio:1;border:1px solid currentColor;display:flex;justify-content:center;gap:4px;padding:6px 0}
@@ -27,10 +28,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (hover:hover){.links a:hover:after{transform:scaleX(1)}}
 .burger{display:none;width:44px;height:44px;border:1px solid currentColor;flex-direction:column;justify-content:center;align-items:center;gap:5px}
 .burger span{display:block;width:20px;height:1px;background:currentColor;transition:transform .3s var(--ease),opacity .2s}
-/* intro state: only the square menu like frame 1 */
-.nav.at-intro .logo,.nav.at-intro .links{opacity:0;transform:translateY(-6px);pointer-events:none}
-.nav.at-intro .burger{display:flex}
-.nav.at-intro{justify-content:flex-start}
 .menu{position:fixed;inset:0;z-index:45;background:rgba(31,30,28,.96);display:flex;flex-direction:column;justify-content:center;padding:0 10vw;gap:2vh}
 .menu a{font-family:'Cormorant';font-weight:300;font-size:clamp(40px,7vw,84px);color:#f3ede3;letter-spacing:.02em}
 .menu[hidden]{display:none}
@@ -113,7 +110,6 @@ body.home .intro-sub{margin-top:clamp(14px,2.6vh,26px);color:#f1e9dc;font-size:c
 /* MOBILE */
 @media (max-width:760px){
   .links{display:none}.burger{display:flex;width:40px;height:40px}
-  .nav.at-intro{justify-content:flex-start}
   .intro-wall img{object-position:58% 50%}
   .intro-beton{background-position:30% 50%}
   body.home .intro-title{font-size:9.4vw;letter-spacing:.24em}
