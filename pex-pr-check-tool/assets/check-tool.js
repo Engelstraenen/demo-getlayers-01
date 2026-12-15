@@ -136,7 +136,7 @@
     var box = h('div', 'ct-cta');
     box.appendChild(h('p', 'ct-cta-t', 'Sollen wir die Punkte für Sie beheben?'));
     var zeileEl = h('div', 'ct-cta-zeile');
-    var a = h('a', 'ct-cta-btn', 'Angebot anfragen'); a.href = '/kontakt'; a.setAttribute('data-herkunft', ''); zeileEl.appendChild(a);
+    var a = h('a', 'ct-cta-btn', 'Angebot anfragen'); a.href = 'https://projektex.de/kontakt'; a.setAttribute('data-herkunft', ''); zeileEl.appendChild(a);
     var mailBody = 'Guten Tag,\n\nich habe den Website-Check für ' + res.url + ' gemacht (Ergebnis: ' + res.score + ' von 100) und bitte um ein Angebot.\n';
     var hk = Object.keys(track).map(function (k) { return k + '=' + track[k]; }).join(', ');
     if (hk) mailBody += '\n(Herkunft: ' + hk + ')\n';
