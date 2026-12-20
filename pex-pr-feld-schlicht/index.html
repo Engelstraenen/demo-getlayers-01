@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Feld &amp; Partner – Schlichte Versionen (Vorschau)</title>
+<link rel="stylesheet" href="assets/base.css">
+<style>
+  .ov { padding-block: clamp(48px, 7vw, 88px); }
+  .ov__head { max-width: 68ch; margin-bottom: 40px; }
+  .ov__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  @media (max-width: 900px) { .ov__grid { grid-template-columns: 1fr; } }
+  .ov__card { background: var(--surface); border: 1px solid var(--rule); border-radius: 3px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+  .ov__card--rec { border-color: var(--acc); border-width: 2px; }
+  .ov__badge { display: inline-block; font-family: var(--sans); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 2px; background: var(--paper-2); color: var(--ink-2); font-weight: 600; margin-bottom: 12px; }
+  .ov__card--rec .ov__badge { background: var(--acc); color: #fff; }
+  .ov__card h2 { font-size: 28px; margin-bottom: 10px; }
+  .ov__card p { color: var(--ink-2); font-size: 16px; }
+  .ov__pts { margin-top: 14px; font-family: var(--sans); font-size: 14px; color: var(--ink-2); display: grid; gap: 6px; }
+  .ov__pts li { padding-left: 14px; position: relative; }
+  .ov__pts li::before { content: "·"; position: absolute; left: 0; color: var(--acc); font-weight: 700; }
+</style>
+</head>
+<body>
+<aside class="demo-bar"><div class="wrap demo-bar__in"><p>PROJEKT EX · Interne Vorschau · Feld &amp; Partner (schlichte Versionen)</p></div></aside>
+<main class="wrap ov">
+  <div class="ov__head">
+    <p class="kicker">Feld &amp; Partner · Kaltakquise-Gegenstück</p>
+    <h1 class="h2">Drei schlichte Website-Versionen</h1>
+    <p class="intro">Gleiche Inhalte, Texte, Farben, Schriften und Fotos wie die technische Feld-Seite – aber ganz ohne Scroll-Film, ohne fixierte Scroll-Szenen, ohne Video-Loops und ohne dampfenden Füller. Nur sanftes Einfahren beim Scrollen.</p>
+  </div>
+  <div class="ov__grid">
+    <article class="ov__card ov__card--rec">
+      <div>
+        <span class="ov__badge">V1.0 · Empfohlen</span>
+        <h2>Klassisch Editorial</h2>
+        <p>Heller, luftiger Einstieg auf warmem Papierweiß mit gerahmtem Fassadenfoto rechts. Maximaler Kontrast zur dunklen technischen Version.</p>
+        <ul class="ov__pts">
+          <li>Zweispaltiger heller Hero + 4-Spalten-Faktenleiste</li>
+          <li>Klare Haarlinien-Reihen für die 5 Leistungen</li>
+          <li>Ruhiges 3×2-Prinzipien-Raster &amp; 3-Spalten-Ratgeber</li>
+        </ul>
+      </div>
+      <a class="btn" href="v1/">V1.0 öffnen <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </article>
+    <article class="ov__card">
+      <div>
+        <span class="ov__badge">V2.0</span>
+        <h2>Architektur &amp; Klarheit</h2>
+        <p>Ruhige Schwester der technischen Seite: dunkles Standbild im Einstieg (Besprechungsraum, kein Video) und asymmetrische 2-Spalten-Struktur.</p>
+        <ul class="ov__pts">
+          <li>Vollbild-Standbild im Hero + dunkles Erstgespräch</li>
+          <li>Asymmetrische 2-Spalten-Sektionen ohne Sticky</li>
+          <li>Leistungen als Karten mit seitlichen Vorschaubildern</li>
+        </ul>
+      </div>
+      <a class="btn" href="v2/">V2.0 öffnen <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </article>
+    <article class="ov__card">
+      <div>
+        <span class="ov__badge">V3.0</span>
+        <h2>Kompakt &amp; Magazin</h2>
+        <p>Aufgeräumt-modern mit zentriertem Typografie-Auftakt über breitem Treppen-Panorama und feinen Rahmen-Karten.</p>
+        <ul class="ov__pts">
+          <li>Zentrierter Hero + 21:9-Architektur-Panorama</li>
+          <li>Leistungen als 1+4-Kartenraster (Leitkarte oben)</li>
+          <li>Ratgeber als Liste mit Termin-Seitenkarte rechts</li>
+        </ul>
+      </div>
+      <a class="btn" href="v3/">V3.0 öffnen <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </article>
+  </div>
+</main>
+</body>
+</html>
